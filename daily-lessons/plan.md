@@ -1,0 +1,25 @@
+# Daily lessons: 6-month plan (Dec 2026 to Jun 2027)
+
+20 minutes a day, Monday to Saturday, posted by Claude at about 7:40 AM Tehran time. Sunday is rest.
+Goal: speak easily about everyday things and with clients in 6 months.
+
+## Weekly routine
+- **Mon, Wed, Fri: Conversation.** One topic, 5 useful phrases, then written answers. Grammar corrected at the end.
+- **Tue: Listening.** A short podcast or video (5 to 8 min). Listen twice, answer 3 questions.
+- **Thu: Pronunciation.** 5 hard sounds or words. Record yourself and compare (shadowing).
+- **Sat: Grammar + review.** One grammar point from the week's mistakes, then a short quiz.
+- **Sun: Rest.**
+
+## Monthly stages
+| Month | Dates | Theme | Grammar |
+|---|---|---|---|
+| 1 | 7 Dec 2026 to 6 Jan 2027 | Daily basics: greetings, small talk, shopping, food, weather | Present simple vs. continuous |
+| 2 | 7 Jan to 6 Feb 2027 | Talking about your life: family, hobbies, work as an architect | Past simple and present perfect |
+| 3 | 7 Feb to 6 Mar 2027 | Client talk: meetings, explaining a design, phone calls, polite requests | Modals (could, would, should) |
+| 4 | 7 Mar to 6 Apr 2027 | Opinions: agreeing, disagreeing, giving reasons | Comparatives, linking words |
+| 5 | 7 Apr to 6 May 2027 | Problems and plans: complaints, changes, deadlines, future plans | Future forms, first conditional |
+| 6 | 7 May to 6 Jun 2027 | Free conversation, final test | Review |
+
+**Check points:** the last Saturday of each month is a 10-minute test conversation.
+
+The record of every lesson is in `practice-log.md` in this folder.
