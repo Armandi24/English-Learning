@@ -3,7 +3,9 @@
 This file is the record of every lesson. Each daily run reads it first, so topics, phrases, words and links are not repeated by mistake.
 
 ## Recurring mistakes (to review on Saturdays)
-- (none yet)
+- Prepositions: "in mid-intensity" -> "at medium intensity"; "focus more in" -> "focus on" (count: 2, first seen 2026-12-05)
+- Adverb position: "Also it helps me" -> "It also helps me" (count: 1)
+- Collocation: "to be ready for daily work" -> "to get ready for work" (count: 1)
 
 ## Lessons
 <!-- Format, newest at the bottom:
@@ -20,4 +22,5 @@ This file is the record of every lesson. Each daily run reads it first, so topic
 - Phrases / words taught: "What are you working on these days?", "I usually start work at...", "At the moment, I'm busy with..."
 - Listening link (Tue): -
 - Grammar point (Sat): present simple vs. present continuous; 5 gap-fill items (designing a villa this month, office opens at 8, it is raining, clients ask questions, learning English these days); speaking task: a normal day vs. this week
-- His mistakes this lesson: (to add after correction)
+- Result: gap-fill 5/5 correct; tenses correct in writing (strength)
+- His mistakes this lesson: "in mid-intensity" -> "at medium intensity"; "to be ready for daily work" -> "to get ready for work"; "Also it helps me" -> "It also helps me"; "focus more in" -> "focus on". Pattern: prepositions. Pronunciation focus given: -ing, "th".
