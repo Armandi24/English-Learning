@@ -4,6 +4,7 @@ This file is the record of every lesson. Each daily run reads it first, so topic
 
 ## Main goal
 Speak naturally: every lesson has natural phrases (collocations, phrasal verbs, contractions, fillers, reactions), a "How a native would say it" version of his answers, and a speak-out-loud / shadowing task. (Set 2026-12-05)
+Added 2026-12-05: voice mode on Mon/Wed/Fri; daily 1-minute recording compared with a native version; optional 10 min free listening, one suggestion every Monday (log it under "Free listening").
 
 ## Recurring mistakes (to review on Saturdays)
 - Prepositions: "in mid-intensity" -> "at medium intensity"; "focus more in" -> "focus on" (count: 2, first seen 2026-12-05)

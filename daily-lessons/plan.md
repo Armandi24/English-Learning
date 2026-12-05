@@ -7,6 +7,11 @@ Goal: speak easily about everyday things and with clients in 6 months.
 - a "How a native would say it" version of your answers
 - a short speak-out-loud or shadowing task (say it aloud, record, compare)
 
+**Speaking more (added 2026-12-05):**
+1. **Voice mode on conversation days (Mon, Wed, Fri):** answer the questions out loud in the Claude app's voice mode, then paste or write your answers in the lesson thread so they are corrected and logged.
+2. **Daily 1-minute recording:** every day, record yourself for 1 minute on your phone and compare it with the native version in the lesson.
+3. **Free listening (optional, 10 min):** podcasts or YouTube in the car or at the gym. Every Monday lesson suggests one for the week.
+
 ## Weekly routine
 - **Mon, Wed, Fri: Conversation.** One topic, 5 useful phrases, then written answers. Grammar corrected at the end.
 - **Tue: Listening.** A short podcast or video (5 to 8 min). Listen twice, answer 3 questions.
