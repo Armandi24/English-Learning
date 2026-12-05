@@ -5,7 +5,8 @@ This file is the record of every lesson. Each daily run reads it first, so topic
 ## Main goal
 Speak naturally: every lesson has natural phrases (collocations, phrasal verbs, contractions, fillers, reactions), a "How a native would say it" version of his answers, and a speak-out-loud / shadowing task. (Set 2026-12-05)
 Added 2026-12-05: voice mode on Mon/Wed/Fri; daily 1-minute recording compared with a native version; optional 10 min free listening, one suggestion every Monday (log it under "Free listening").
-Added 2026-12-05: an MP3 with every lesson (voice af_heart, slow, pauses to repeat; dialogues: af_heart + bm_george). Every shadowing task also gets a shadowing MP3 (--shadow, speed 0.82; lesson MP3 speed 0.75, set slower on 2026-12-05). Speed grows each month to normal in Month 6: lesson 0.75/0.80/0.85/0.90/0.95/1.0, shadowing 0.82/0.86/0.89/0.92/0.96/1.0 (script flag --month=N) in audio/shadowing/., saved in /mnt/project-files/english/audio/.
+Added 2026-12-05: an MP3 with every lesson (voice af_heart, slow, pauses to repeat; dialogues: af_heart + bm_george). Every shadowing task also gets a shadowing MP3 (--shadow, speed 0.82; lesson MP3 speed 0.75, set slower on 2026-12-05). Speed grows each month to normal in Month 6: lesson 0.75/0.80/0.85/0.90/0.95/1.0, shadowing 0.82/0.86/0.89/0.92/0.96/1.0 (script flag --month=N)
+Added 2026-12-05: one night-mode lesson visual per lesson, style in english/visuals/STYLE.md, saved as english/visuals/YYYY-MM-DD-topic.png. in audio/shadowing/., saved in /mnt/project-files/english/audio/.
 
 ## Recurring mistakes (to review on Saturdays)
 - Prepositions: "in mid-intensity" -> "at medium intensity"; "focus more in" -> "focus on" (count: 2, first seen 2026-12-05)
