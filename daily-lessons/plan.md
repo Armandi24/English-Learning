@@ -31,6 +31,17 @@ Goal: speak easily about everyday things and with clients in 6 months.
 | 5 | 7 Apr to 6 May 2027 | Problems and plans: complaints, changes, deadlines, future plans | Future forms, first conditional |
 | 6 | 7 May to 6 Jun 2027 | Free conversation, final test | Review |
 
+**Audio speed:** a little faster every month, up to normal native speed in Month 6. (1.0 = normal speed)
+
+| Month | Lesson MP3 (with pauses) | Shadowing MP3 |
+|---|---|---|
+| 1 | 0.75 | 0.82 |
+| 2 | 0.80 | 0.86 |
+| 3 | 0.85 | 0.89 |
+| 4 | 0.90 | 0.92 |
+| 5 | 0.95 | 0.96 |
+| 6 | 1.0 (normal) | 1.0 (normal) |
+
 **Check points:** the last Saturday of each month is a 10-minute test conversation.
 
 The record of every lesson is in `practice-log.md` in this folder.
