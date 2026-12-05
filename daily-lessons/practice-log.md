@@ -2,6 +2,9 @@
 
 This file is the record of every lesson. Each daily run reads it first, so topics, phrases, words and links are not repeated by mistake.
 
+## Main goal
+Speak naturally: every lesson has natural phrases (collocations, phrasal verbs, contractions, fillers, reactions), a "How a native would say it" version of his answers, and a speak-out-loud / shadowing task. (Set 2026-12-05)
+
 ## Recurring mistakes (to review on Saturdays)
 - Prepositions: "in mid-intensity" -> "at medium intensity"; "focus more in" -> "focus on" (count: 2, first seen 2026-12-05)
 - Adverb position: "Also it helps me" -> "It also helps me" (count: 1)

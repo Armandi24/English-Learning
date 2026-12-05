@@ -2,6 +2,10 @@
 
 20 minutes a day, Monday to Saturday, posted by Claude at about 7:40 AM Tehran time. Sunday is rest.
 Goal: speak easily about everyday things and with clients in 6 months.
+**Main goal: speak naturally.** Every lesson includes:
+- natural spoken English: collocations, phrasal verbs, contractions (I'm, it's, gonna), fillers and reactions ("Oh really?", "I see", "Kind of", "To be honest...")
+- a "How a native would say it" version of your answers
+- a short speak-out-loud or shadowing task (say it aloud, record, compare)
 
 ## Weekly routine
 - **Mon, Wed, Fri: Conversation.** One topic, 5 useful phrases, then written answers. Grammar corrected at the end.
