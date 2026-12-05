@@ -10,7 +10,7 @@ Goal: speak easily about everyday things and with clients in 6 months.
 **Speaking more (added 2026-12-05):**
 1. **Voice mode on conversation days (Mon, Wed, Fri):** answer the questions out loud in the Claude app's voice mode, then paste or write your answers in the lesson thread so they are corrected and logged.
 2. **Daily 1-minute recording:** every day, record yourself for 1 minute on your phone and compare it with the native version in the lesson.
-3. **Lesson audio (MP3):** every lesson comes with an MP3 in the voice "Heart" (US woman): the useful phrases, the native version, and shadowing sentences, read a little slowly with a pause after each sentence so you can repeat.
+3. **Lesson audio (MP3):** every lesson comes with an MP3 in the voice "Heart" (US woman): the useful phrases, the native version, and shadowing sentences, read a little slowly with a pause after each sentence so you can repeat. Two-person dialogues use "Heart" for the first speaker and "George" (British man) for the second.
 4. **Free listening (optional, 10 min):** podcasts or YouTube in the car or at the gym. Every Monday lesson suggests one for the week.
 
 ## Weekly routine
