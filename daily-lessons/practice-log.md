@@ -45,3 +45,13 @@ Program redesigned to be motivating: continuing story (architect opens a studio 
 - Next (Day 2, Tue 2026-12-08): voicemail from Tiago, harder; past tense + prepositions + listening.
 
 Mistake counts update 2026-12-07: time prepositions (in eight o'clock) 1; interested about 1; past tense (She start) 1; I'm focus on 1; suggested me to meet 1; FIXED: focus on.
+
+### 2026-12-08 (Tue) - Voice session 2 "Voicemail" - Month 1 (done Sun 2026-12-06 evening, right after session 1)
+- Method: voicemail listening (Tiago, normal speed), 3 questions, retell, reply, Speed round. 13:43 min.
+- Phrases / words taught: oven broke, get back to someone, appointment, change of plan
+- Result: voicemail questions 1/3 first try, replays 0; target phrases used alone 1 ("interested in"); review 3/3 OK; twist NOT handled (partial); no Persian. WPM 80/90/85 (estimate), longest answer about 74 s. Difficulty 5/5, fun 3/5 = too hard, listening hardest. Level B1.
+- His mistakes this lesson: "discussing about my money" -> "discussing my payment"; "from her sister" -> "from his sister"; "His oven brokes" -> "His oven broke"; "in a morning" -> "in the morning"; "I received him an email" -> "I received an email from him". Weak: understanding and remembering spoken details (meeting times).
+- XP +58 (mission 20, phrase 3, review 15, fixed mistake 10, speed round 10). Total 119, Level 1, streak 2. 
+- Adjustment: next day slower, listening support (repeat key details, allow 2 replays), more fun, target difficulty 3/5.
+
+Mistake counts update 2026-12-08: irregular past (brokes) -> past tense total 2; in a morning 1; discuss about 1; received him an email 1; his/her 1; FIXED: interested in.
