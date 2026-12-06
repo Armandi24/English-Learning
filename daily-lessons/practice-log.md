@@ -55,3 +55,13 @@ Mistake counts update 2026-12-07: time prepositions (in eight o'clock) 1; intere
 - Adjustment: next day slower, listening support (repeat key details, allow 2 replays), more fun, target difficulty 3/5.
 
 Mistake counts update 2026-12-08: irregular past (brokes) -> past tense total 2; in a morning 1; discuss about 1; received him an email 1; his/her 1; FIXED: interested in.
+
+### 2026-12-09 (Wed) - Voice session 3 "The Sculpture Mix-up" - Month 1 (done Sun 2026-12-06 night)
+- Method: role-play with Tiago, directions, next meeting plan. Speed round SKIPPED (he chose to finish), twist not handled, review item 1 not asked by the AI. Minutes not tracked.
+- Phrases / words taught: check-back phrase "So you mean Friday at seven, right?", "Could you say that again?", found out
+- Result: listening about 4/7 first try, 3 replays; target phrases 0 exact; review (3) OK; fixed: "in the morning"; "found out" fixed only when corrected. No Persian. Difficulty 4/5, fun 4/5. Level B1.
+- His mistakes this lesson: "I already find out" -> "found out"; "finally finally meet" -> "we finally met"; "I w- come here" -> "I came here"; "Friday and at seven" -> "on Friday at seven"; "fascinated in" -> "fascinated by". Weak: irregular past, losing the sentence when unsure and stopping with "uh".
+- Voice AI problem: it mixed roles in the summary ("at your place") and let him skip phases. Day 4 adds a phases-done line and a stricter no-skip rule.
+- XP +35 (mission 20, review 5, fixed mistake 10). Total 154, LEVEL 2 Resident, streak 3.
+
+Mistake counts update 2026-12-09: irregular past total about 5 (find/found, meet/met, come/came, brokes); on Friday 1; fascinated by 1; final d in found (maybe); FIXED: in the morning.
