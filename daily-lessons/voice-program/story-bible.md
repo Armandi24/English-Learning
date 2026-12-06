@@ -10,7 +10,7 @@ AI voice rule: normal natural English, short turns. The characters have simple c
 
 ## Week 1 (Dec 7-12): Settling in
 - Mon Mission 1 "Arrival": cafe with Clara, small talk, order. TWIST: Clara's brother needs an architect. CLIFFHANGER: he will call you tomorrow.
-- Tue Voicemail: Tiago's message (time, place, a problem about his bakery). Answer 3 questions, retell, leave a reply.
+- Tue Voicemail (written, day-002): Tiago's message (time, place, a problem about his bakery). Answer 3 questions, retell, leave a reply.
 - Wed Mission 2 "Market": buy food, ask prices and quantities, a small mistake with the bill. Speed round: tell the story of your first days.
 - Thu Voice Lab: pronounce the key phrases of the week, rehearse a 30-second self-introduction for clients.
 - Fri Mission 3 "Dinner at Ines": plans, likes/dislikes, polite disagreement.

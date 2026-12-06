@@ -35,3 +35,13 @@ Added 2026-12-05: one night-mode lesson visual per lesson, style in english/visu
 He now practices by voice in an external AI (Claude voice mode or ChatGPT project voice), not in the Vox project chat. Loop: Vox gives a ready-to-paste daily instruction -> he practices -> voice AI writes a SESSION SUMMARY -> he pastes it in Vox -> Vox logs mistakes/words/level here and writes the next instruction. Files: english/voice-program/ (program.md, daily-instruction-template.md, summary-format.md, day-001-instruction.md). The voice AI has no memory, so each instruction carries focus mistakes, target words and review items (spaced: 1/3/7/14 days). Schedule: Mon-Sat 20 min, Sun rest; Tue listening+retell, Thu pronunciation/shadowing, Sat grammar+quiz. Log each voice session under Lessons as "Voice session".
 ### Update 2026-12-06: voice program v2 "Porto Studio"
 Program redesigned to be motivating: continuing story (architect opens a studio in Porto), daily missions, twist card, cliffhanger, XP/levels/streak/badges, Saturday boss, Speed round (same story 90/60/45 s) with WPM tracking. Files in english/voice-program/ (program.md, story-bible.md, scoreboard.md, template, summary-format, day-001). Summary now includes story state, counts, WPM, level guess. Score is kept in scoreboard.md.
+
+### 2026-12-07 (Mon) - Voice session 1 "Arrival" - Month 1 (done early, Sun 2026-12-06 evening)
+- Method: free chat + role-play (cafe with Clara), twist handled, Speed round done. About 11 min.
+- Phrases / words taught: In a hurry, What brought you here?, Pass that on, I'm new to your town
+- Result: target phrases 2 (I'm new to..., I usually start work at...), review OK 2, "focus on" fixed, no Persian. WPM round 1/2/3 about 100/85/90 (estimate, round 2 slower than round 1). Longest answer about 60 s. Difficulty 2/5, fun 5/5. Level guess B1.
+- His mistakes this lesson: "I'm focus on" -> "I'm focusing on"; "in eight o'clock" -> "at eight o'clock"; "She start talking" -> "She started talking"; "interested about" -> "interested in"; "suggested me to meet" -> "suggested that I meet"; "get ready for work" used with a wrong time preposition. Weak: past tense, prepositions, understanding questions first time.
+- XP +61 (mission 20, phrases 6, review 10, fixed mistake 10, speed round 10, twist no-Persian 5). Total 61, Level 1, streak 1. Badges: First Word, No-Persian Day.
+- Next (Day 2, Tue 2026-12-08): voicemail from Tiago, harder; past tense + prepositions + listening.
+
+Mistake counts update 2026-12-07: time prepositions (in eight o'clock) 1; interested about 1; past tense (She start) 1; I'm focus on 1; suggested me to meet 1; FIXED: focus on.
