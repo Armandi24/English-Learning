@@ -1,10 +1,11 @@
 # Scoreboard (Vox updates after every summary)
-Level: 1 Newcomer | XP: 119 | Next level: 150 XP (31 to go)
-Streak: 2 | Freezes this week: 1
+Level: 2 Resident (reached 2026-12-09) | XP: 154 | Next level: 400 XP (246 to go)
+Streak: 3 | Freezes this week: 1
 Badges: First Word, No-Persian Day
-Fixed mistakes: "focus on", "interested in"
-WPM (Speed round, estimates): D1 100/85/90; D2 80/90/85 | Longest answer: 74 s
-Difficulty/fun: D1 2/5, 5/5; D2 5/5, 3/5 (target next: difficulty 3, fun 4+)
+Fixed mistakes: "focus on", "interested in", "in the morning"
+WPM (Speed round, estimates): D1 100/85/90; D2 80/90/85; D3 skipped | Longest answer: 74 s
+Difficulty/fun: D1 2/5, 5/5; D2 5/5, 3/5; D3 4/5, 4/5 (target: difficulty 3, fun 4+)
 ## Log
-- Mon Arrival (done Sun 12-06): +61 XP
-- Tue Voicemail (done Sun 12-06): +58 XP (20 mission, 3 phrase, 15 review, 10 fixed, 10 speed). No twist points.
+- Mon Arrival: +61 XP
+- Tue Voicemail: +58 XP
+- Wed Sculpture Mix-up: +35 XP (20 mission, 5 review, 10 fixed). No speed round, no twist.

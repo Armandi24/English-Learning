@@ -4,7 +4,8 @@
 SESSION SUMMARY
 Date:
 Mission: (day name + title)
-Minutes: (real, my estimate if you cannot know)
+Minutes: (estimate, never write "not tracked")
+Phases done: P1 P2 P3 P4 (yes/no each)
 Story state: (2 short sentences: what happened, where we stopped)
 Choice I made: (the option I picked)
 Target phrases used naturally: (list; count = N)
