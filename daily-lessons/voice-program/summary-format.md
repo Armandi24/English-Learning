@@ -1,24 +1,24 @@
-# Summary format (the voice AI must write this at the end)
-
-You do not need to type this. The voice AI writes it. Then you copy and paste it into Vox. (The daily instruction already tells the AI to use this format.)
+# SESSION SUMMARY format (the voice AI writes this at the end)
 
 ```
 SESSION SUMMARY
-Date: YYYY-MM-DD
-Day/Method: (e.g. Mon - role-play)
-Topic:
-Minutes: (real time)
-Top mistakes (max 5):
-1. I said: "..." -> Better: "..." (reason, 3-6 words)
-2. ...
-Review items check (from the instruction): for each one: OK / still wrong / not used
-New words and phrases (max 6): word - simple meaning - my sentence
-Pronunciation notes (max 3): word - what was unclear - how to say it
-Done well (max 3):
-Self-rated difficulty (you tell the AI): 1 (too easy) - 5 (too hard)
-Fun/energy (1-5):
-Suggested next focus (1-2 things):
-Anything else I want to tell my teacher:
+Date:
+Mission: (day name + title)
+Minutes: (real, my estimate if you cannot know)
+Story state: (2 short sentences: what happened, where we stopped)
+Choice I made: (the option I picked)
+Target phrases used naturally: (list; count = N)
+Review items: (each = OK / wrong / not used)
+Old mistakes fixed or repeated: (each = fixed / repeated)
+Twist handled: yes/no, used Persian: yes/no (how many times)
+Speed round: done yes/no; my words per minute round 1 / 2 / 3 (estimate); longest answer without stopping (seconds, estimate)
+Top mistakes (max 5, 3-6 is best): "I said: ... -> Better: ..." (reason, 3-6 words)
+New words and phrases (max 6): phrase - simple meaning - my sentence
+Pronunciation notes (max 3): word - problem - how to say it (write "maybe" if only from transcript)
+Done well (max 3, specific): (e.g. "used 'I'm busy with' correctly twice")
+Honest weak point today (1 line):
+Level guess: A2 / B1 / B1+ / B2 (+1 reason)
+Difficulty 1-5 (me): ; Fun 1-5 (me):
+Suggested next focus (1-2):
 ```
-
-Rules for the voice AI: B1 English, short, no long text, no emojis, quote my real words (not invented ones). If pronunciation notes come only from the transcript, say "maybe".
+Rules: B1 English, short, no emojis, quote my real words only, do not invent mistakes, no empty praise. If a count is not sure, write "about".
