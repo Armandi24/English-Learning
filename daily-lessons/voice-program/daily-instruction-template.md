@@ -1,6 +1,7 @@
-# Daily mission template (Vox fills {BRACES}; you copy START to END)
+# Daily mission template v3 (Vox fills {BRACES}; the file to deliver is the text between START and END)
 FILE RULE: the delivered file is only the text between START and END (no markers, no title, no notes). Name it day-NNN-weekday-topic-NNNNchars.md (NNNN = character count). This template file itself is only for Vox.
-HARD LIMIT: ChatGPT accepts max 8000 characters. The text between START and END must stay under 8000 (aim for 7500). Vox checks every file with a character count before delivering. Day types: Mission (Mon/Wed/Fri), Voicemail (Tue: Phase 2 = voicemail played once, 3 questions, retell, reply), Voice Lab (Thu: shadowing, sound game, pitch), Boss (Sat: no hints, 5 review questions). The empty template is about 5000 characters, so the filled-in parts must add less than 3000.
+HARD LIMIT: ChatGPT accepts max 8000 characters. The text between START and END must stay under 8000 (aim for 7500). Vox checks every file with wc -m before delivering. The empty template is about 4900 characters (4873), so all filled-in parts together must stay under about 3100 (aim 2700). Recipes (W+M+T+R+C with slots filled) use about 1100; the rest (story, choice, cliffhanger, focus mistakes, phrases, cards, score card) about 1600. M7/M8 days add 600-900 of texts or lines: then keep STORY SO FAR under 300 and use max 2 review cards.
+HOW TO FILL (v3): 1) Pick W / M / T / R / C with the rotation rules and rating rules in program.md; check the last 3 days. 2) Copy the exact recipe text from menus.md into {W_TEXT}, {M_TEXT}, {T_TEXT}, {R_TEXT}, {C_TEXT} and fill its {slots}. 3) Write 1-3 review cards from mistake-bank.md as: (1) Ask "..." Right: "...". 4) Fill the 2 pre-filled summary lines: "Format:" (for example W2 / M9 / T9 / R2 / C3) and "Repeat round: type R?". 5) Count task units (program.md). 6) Run wc -m on the START-END text. Tue = M7 (put the audio texts and questions inside {M_TEXT}), Thu = M8 (put the lines inside {M_TEXT}), Sat = BOSS (no hints, 5 review cards in P1; only 1 R round). Old day files (1-8) keep the old shape; do not change them.
 
 ---START---
 FIRST ACTION: Read all of this. Then say ONLY 2 sentences: the mission title and one sentence of the story so far. Ask "Ready?" and wait. Do not start before I say yes.
@@ -12,22 +13,21 @@ LISTENING HELP: Before facts say "Listen for 2 things". Say each time, place, na
 
 SCORE CARD: Level {LEVEL} {LEVEL_NAME} | XP {XP} | Streak {STREAK} | Next level at {NEXT_XP}
 STORY SO FAR (keep these facts exactly): {STORY_SO_FAR}
-MISSION: {MISSION_TITLE} ({DAY_TYPE}). Phase 2 steps:
-{STEPS}
+MISSION: {MISSION_TITLE} ({DAY_TYPE}). {M_TEXT}
 CHOICE (offer at the start of Phase 2, I pick): A) {CHOICE_A} B) {CHOICE_B}
-TWIST (secret): {TWIST} Reveal it after my 4th answer in Phase 2.
+TWIST (secret; reveal it after my 4th answer in Phase 2): {T_TEXT}
 CLIFFHANGER (your last story line): {CLIFFHANGER}
 
 MY FOCUS MISTAKES (listen; do not name them during Phase 2):
 {FOCUS_MISTAKES}
 TARGET PHRASES (steer the talk so I need them; points when I use them): {TARGET_PHRASES}
-REVIEW ITEMS (ask cold, no hint first; if I fail give one hint, then the answer): {REVIEW_ITEMS}
+REVIEW CARDS (ask cold, no hint first; if I fail give one hint, then the answer): {REVIEW_CARDS}
 
 PHASES (you cannot see a clock, so count turns; I set a phone timer for 18 minutes)
-P1 Warm-up (about 3 turns): review items, then one easy question about my day.
-P2 Mission (about 11 turns): the steps above.
-P3 Speed round: ask me to tell {ROUND3_STORY} 3 times: 90 seconds, then 60, then 45. After each round give one short tip and count my rough words per minute.
-P4 Check (about 3 turns): say 2 wrong sentences like mine (one {CHECK_A}, one {CHECK_B}); I fix them and say why. Then {PRON_CHECK}.
+P1 Warm-up (about 3 turns): ask my review cards, one at a time. {W_TEXT}
+P2 Mission (about 11 turns): the mission above.
+P3 Repeat round: {R_TEXT}
+P4 Check (about 3 turns): {C_TEXT} Then {PRON_CHECK}.
 P5 Ending: see ENDING.
 Say the phase name quietly when it changes (for example "Mission time.").
 
@@ -52,16 +52,17 @@ ENDING (P5)
 SESSION SUMMARY
 Date: {DATE}
 Mission: {DAY} - {MISSION_TITLE}
+Format: {FORMAT_CODES}
 Minutes: (estimate, never "not tracked")
 Phases done: P1 P2 P3 P4 (yes/no each)
 Story state: (2 short sentences)
-Choice I made:
+Choice I made: (A or B, never "not used")
 Listening: details understood on first try (about N of M); check-back phrase used N times; replays N
 Target phrases used naturally: (list; count = N)
-Review items: (each = OK / wrong / not used)
+Review items: (each = OK / OK after hint / wrong)
 Old mistakes fixed or repeated: (each = fixed / repeated)
 Twist handled: yes/no; used Persian: yes/no (how many times)
-Speed round: done yes/no; words per minute round 1 / 2 / 3 (estimate); longest answer without stopping in seconds (estimate)
+Repeat round: type {R_CODE}; done yes/no; words per minute per round (estimate); past verbs wrong per round (about N); longest answer without stopping in seconds (estimate)
 Top mistakes (max 5): "I said: ... -> Better: ..." (reason in 3-6 words)
 New words and phrases (max 6): phrase - simple meaning - my sentence
 Pronunciation notes (max 3): word - problem - how to say it ("maybe" if only from transcript)
