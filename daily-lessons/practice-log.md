@@ -92,3 +92,13 @@ Mistake counts update 2026-12-11: irregular past about 7 (find out in fast speec
 - Next (Day 7, Mon 2026-12-14): "The Lost Tram" (Week 2). Includes a short rematch of the landlord call and a fun riddle twist.
 
 Mistake counts update 2026-12-12: broken repeated (2); I don't touch it 1; came in Porto 1; other peoples 1; without no cause 1; FIXED: I don't live, spent time making, time prepositions.
+
+### 2026-12-14 (Mon) - Voice session 7 "The Lost Tram" - Month 1, Week 2 (done Mon 2026-12-07)
+- Method: warm-up review, tram story (ticket window, asleep on tram, driver Ze, riddle twist), retell Speed round, check. All 4 phases done, about 18 min. The Mr. Alves rematch call was not recorded (skipped or not logged).
+- Result: listening numbers/times about 3/4 first try (better); check-back phrase 2 times (first real use, good); polite question "Could you tell me where the platform is?" used; twist handled; no Persian; review (1) wrong, (2) OK after hint, (3) not used. Speed round only round 3 about 90 WPM, about 3 past errors. Longest answer about 45 s. Difficulty 5/5 (too hard), fun 3/5. Level B1+.
+- His mistakes this lesson: "I fell to sleep", "nobody were inside", "Could you tell me where is the platform?", "the oven is completely brick" (word), "at eight" vs "before eight".
+- XP +61 (mission 20, phrases 6, fixed 20, speed round 10, twist 5). Total 419, LEVEL 3 Regular, streak 7.
+- Lesson learned: too many tasks in one session (4 steps + rematch + twist) made it 5/5. Day 8 has fewer tasks, 2 retell rounds, multiple-choice listening.
+- Next (Day 8, Tue 2026-12-15): listening day "Radio Porto Mystery", easy (target 2-3).
+
+Mistake counts update 2026-12-14: fell to sleep 1; nobody were 2; polite question word order 1 (fixed after correction); at/before eight 1; FIXED: went/bought, completely broken.
