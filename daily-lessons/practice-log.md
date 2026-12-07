@@ -102,3 +102,10 @@ Mistake counts update 2026-12-12: broken repeated (2); I don't touch it 1; came 
 - Next (Day 8, Tue 2026-12-15): listening day "Radio Porto Mystery", easy (target 2-3).
 
 Mistake counts update 2026-12-14: fell to sleep 1; nobody were 2; polite question word order 1 (fixed after correction); at/before eight 1; FIXED: went/bought, completely broken.
+
+### 2026-12-07 (Mon) - Program change: v3 "Porto Studio with variety" is live from Day 9
+- Why: he said the first 7 days all had the same story shape and asked for a more exciting program with many different practice types. He approved the v3 plan today.
+- What changed: (1) Menus: each day Vox picks 1 type for warm-up (W1-W4), mission (M1-M12), twist (T1-T9), repeat round (R1-R7) and check (C1-C4); same 5 phases. (2) No type comes back within 3 days; Tue = listening, Thu = shadowing, Sat = boss. (3) Difficulty rules from his ratings: task units (6 easy, 7 normal, 8 hard), one change at a time, listening and shadowing ladders. (4) Mistake bank: cards move through boxes after 1, 3, 7 and 14 days (mistake-bank.md); FIXED = right with no hint in the last box, +10 XP. (5) Summary: new "Format:" line, "Repeat round" line, and "OK after hint" in the review line. (6) New badges, a type-ratings table, calendar for Days 9-30 (story-bible.md).
+- Unchanged: 5-phase frame, XP, streak, ChatGPT voice, under 8000 characters, pure paste-ready file, old day files 1-8.
+- Calendar fix: a few types in the approved draft repeated inside 3 days (warm-up, check, twist), so only their codes were changed.
+- Next: Day 8 summary (Tue 2026-12-15 mission), then Day 9 "Who is the red scarf man?" (W2 / M9 / T9 / R2 / C3).
