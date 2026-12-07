@@ -54,6 +54,9 @@ Honest numbers (not only fun): Vox also tracks your speed in the Speed round (wo
 - Prompt design for voice AI: short labeled sections, clear trigger-action rules, state the language, avoid overlapping rules. [OpenAI voice prompting guide](https://developers.openai.com/api/docs/guides/realtime-models-prompting)
 - Honest limit: I found no study of this exact loop. We test it with the monthly exam and the WPM numbers.
 
+## Hard limit: 8000 characters
+ChatGPT accepts at most 8000 characters in an instruction. Every daily instruction must be under 8000 characters (aim for 7500). Vox checks the text between START and END with a character count (wc -m) before delivering. Keep the fixed rules short and put only today's facts in the filled parts.
+
 ## Robust voice instruction: how it is built
 - FIRST ACTION line: the AI must say a fixed opening and wait for you.
 - 5 phases with turn counts (the AI cannot see a clock). You set a phone timer for 18 minutes; when it rings, say "finish".
