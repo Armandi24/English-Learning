@@ -83,3 +83,12 @@ Mistake counts update 2026-12-10: irregular past about 6; at/on swap in times 2;
 - Next (Day 6, Sat 2026-12-12): BOSS "The Cold Flat" + weekly review.
 
 Mistake counts update 2026-12-11: irregular past about 7 (find out in fast speech); I'm not live 1; broke/broken 1; spent time for making 1; FIXED: on Friday at seven, fascinated by, architecture.
+
+### 2026-12-12 (Sat) - Voice session 6 BOSS "The Cold Flat" - Month 1 (done Mon 2026-12-07)
+- Method: weekly review (5 cold questions), boss scene with landlord Mr. Alves (choice A, calm), Speed round, check. All 4 phases done, about 11 min.
+- Result: BOSS NOT YET (2 of 5 points, needed 4); weekly review Q1 OK, Q4 OK, Q2/Q3/Q5 wrong; listening about 2 of 6 numbers; check-back phrase 0 times; twist missed; target phrases 4. WPM 80/80/95 (estimate), longest answer about 70 s. Difficulty 3/5, fun 3/5. Level B1+.
+- His mistakes this lesson: "I don't touch it" -> "I didn't touch it"; "I came here in Porto" -> "I came to Porto"; "completely break" -> "broken"; "other peoples" -> "other people"; "without no cause" -> "without any cause". Weak: grammar drops when speaking faster; numbers and times in listening.
+- XP +82 (mission 20, phrases 12, review 10, fixed 30, speed round 10). No boss bonus. Total 358, Level 2 (42 to Level 3), streak 6. Badges: 6-Day Week, Prepositions Fixed.
+- Next (Day 7, Mon 2026-12-14): "The Lost Tram" (Week 2). Includes a short rematch of the landlord call and a fun riddle twist.
+
+Mistake counts update 2026-12-12: broken repeated (2); I don't touch it 1; came in Porto 1; other peoples 1; without no cause 1; FIXED: I don't live, spent time making, time prepositions.
