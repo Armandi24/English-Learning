@@ -74,3 +74,12 @@ Mistake counts update 2026-12-09: irregular past total about 5 (find/found, meet
 - XP +35 (mission 20, speed round 10, twist answered 5). Total 189, Level 2, streak 4.
 
 Mistake counts update 2026-12-10: irregular past about 6; at/on swap in times 2; architectures 1; pronunciation (maybe): found, spent, architect.
+
+### 2026-12-11 (Fri) - Voice session 5 "7 AM at the Bakery" - Month 1 (done Mon 2026-12-07)
+- Method: role-play with Tiago (fast version, choice B), site visit, appointment, twist (1920 drawing), Speed round, check. All 4 phases done, about 18 min.
+- Result: listening 1/3 first try (Monday at nine heard as "Monday at night", Friday at seven as "eight"); check-back phrase used once; review 3/3 (one after a hint); target phrases 4; twist handled, no Persian. WPM 80/90/100 (estimate), longest answer about 20 s. Difficulty 3/5, fun 5/5. Level B1+.
+- His mistakes this lesson: "after he find out" -> "found out"; "I'm not live here" -> "I don't live here"; "completely broke" -> "broken"; "spent time for making" -> "spent time making"; wrong number/time heard.
+- XP +87 (mission 20, phrases 12, review 10, fixed 30, speed round 10, twist 5). Total 276, Level 2, streak 5. Badge: Twist Master.
+- Next (Day 6, Sat 2026-12-12): BOSS "The Cold Flat" + weekly review.
+
+Mistake counts update 2026-12-11: irregular past about 7 (find out in fast speech); I'm not live 1; broke/broken 1; spent time for making 1; FIXED: on Friday at seven, fascinated by, architecture.
