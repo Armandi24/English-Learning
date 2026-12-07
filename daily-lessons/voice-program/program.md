@@ -57,6 +57,9 @@ Honest numbers (not only fun): Vox also tracks your speed in the Speed round (wo
 ## Hard limit: 8000 characters
 ChatGPT accepts at most 8000 characters in an instruction. Every daily instruction must be under 8000 characters (aim for 7500). Vox checks the text between START and END with a character count (wc -m) before delivering. Keep the fixed rules short and put only today's facts in the filled parts.
 
+## File rule (from the user)
+Each daily instruction file is PURE paste-ready text: no title, no notes, no START/END markers, no comments. Select all, copy, paste. Extra info goes in the file name: day-NNN-weekday-topic-NNNNchars.md (the number is the character count, must be under 8000).
+
 ## Robust voice instruction: how it is built
 - FIRST ACTION line: the AI must say a fixed opening and wait for you.
 - 5 phases with turn counts (the AI cannot see a clock). You set a phone timer for 18 minutes; when it rings, say "finish".
