@@ -1,4 +1,5 @@
 # Daily mission template (Vox fills {BRACES}; you copy START to END)
+FILE RULE: the delivered file is only the text between START and END (no markers, no title, no notes). Name it day-NNN-weekday-topic-NNNNchars.md (NNNN = character count). This template file itself is only for Vox.
 HARD LIMIT: ChatGPT accepts max 8000 characters. The text between START and END must stay under 8000 (aim for 7500). Vox checks every file with a character count before delivering. Day types: Mission (Mon/Wed/Fri), Voicemail (Tue: Phase 2 = voicemail played once, 3 questions, retell, reply), Voice Lab (Thu: shadowing, sound game, pitch), Boss (Sat: no hints, 5 review questions). The empty template is about 5000 characters, so the filled-in parts must add less than 3000.
 
 ---START---
