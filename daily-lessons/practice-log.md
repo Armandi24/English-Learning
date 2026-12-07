@@ -65,3 +65,12 @@ Mistake counts update 2026-12-08: irregular past (brokes) -> past tense total 2;
 - XP +35 (mission 20, review 5, fixed mistake 10). Total 154, LEVEL 2 Resident, streak 3.
 
 Mistake counts update 2026-12-09: irregular past total about 5 (find/found, meet/met, come/came, brokes); on Friday 1; fascinated by 1; final d in found (maybe); FIXED: in the morning.
+
+### 2026-12-10 (Thu) - Voice session 4 "Voice Lab: Grandma Rosa" - Month 1 (done Mon 2026-12-07 morning)
+- Method: shadowing (5 sentences), sound game (5 pairs), 30-second pitch to Grandma Rosa, Speed round, check. All 4 phases done. About 14 min.
+- Result: shadowing 8/10, sound game 9/10, pitch 7/10. Speed round (60/45/30 s pitch) about 70/100/110 WPM, rising each round (estimate). Difficulty 3/5, fun 4/5 = right level. Level B1.
+- His mistakes this lesson: "I find something yesterday" -> "I found something yesterday"; "We met at Friday on seven" -> "We're meeting on Friday at seven"; "some fascinating architectures" -> "architecture" (uncountable). Pronunciation (maybe): final sounds in found, spent, architect.
+- Voice AI problem: summary dropped lines (target phrases, review items, fixed mistakes, Persian). Day 5 repeats "copy format exactly" rule.
+- XP +35 (mission 20, speed round 10, twist answered 5). Total 189, Level 2, streak 4.
+
+Mistake counts update 2026-12-10: irregular past about 6; at/on swap in times 2; architectures 1; pronunciation (maybe): found, spent, architect.

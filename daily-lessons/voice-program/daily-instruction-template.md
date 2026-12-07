@@ -71,7 +71,7 @@ Honest weak point today (1 line):
 Level guess: A2 / B1 / B1+ / B2 (+1 reason)
 Difficulty 1-5 (me): ; Fun 1-5 (me):
 Suggested next focus (1-2):
-Rules: short B1 English, no emojis, quote my real words only, never invent mistakes.
+Rules: copy these lines EXACTLY, same order, plain text (no tables, no bold, no headings). Do not remove any line; write "not used" or "none" if empty. Short B1 English, no emojis, quote my real words only, never invent mistakes.
 ---END---
 
 ## Notes for Vox (not for pasting)
